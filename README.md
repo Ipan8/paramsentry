@@ -1,1 +1,1 @@
-# paramsentry
+ParamSentry — Bittensor subnet governance sentinel
